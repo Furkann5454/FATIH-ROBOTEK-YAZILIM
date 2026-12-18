@@ -1,4 +1,4 @@
-"""GPS örnekleme aracını başlatır."""
+"""GPS_Al.py [adres] [baud] ile konum örneklerini toplayıp ortalamasını yazdırır."""
 
 import sys
 from pathlib import Path
