@@ -1,4 +1,5 @@
 # FATİH ROBOTEK
+[Görev başlatıcıları](ROBOTEK/) · [Uçuş ayarları](fatih_robotek/ayarlar.py) · [Saha ölçümleri](docs/) · [Testler](tests/)
 
 DroneKit ve MAVLink ile dört hedef arasında uçuş, iniş ve başlangıç noktasına (HOME) dönüş görevlerini yöneten Python projesi. İki görev akışı aynı saha ayarlarını kullanır.
 
