@@ -1,4 +1,4 @@
-"""Eski çalıştırma yolunu koruyan görev başlatıcısı."""
+"""Hedef_4 ile başlayan üç turluk doğrudan LAND görevi."""
 
 import sys
 from pathlib import Path

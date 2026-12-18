@@ -1,4 +1,4 @@
-"""Eski çalıştırma yolunu koruyan görev başlatıcısı."""
+"""GUIDED ile alçalma ve LAND geçişi kullanan üç turluk görev."""
 
 import sys
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""Eski çalıştırma yolunu koruyan görev başlatıcısı."""
+"""Doğrudan LAND kullanan dört turluk ana görev."""
 
 import sys
 from pathlib import Path
