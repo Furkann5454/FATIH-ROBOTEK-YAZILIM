@@ -1,4 +1,6 @@
+# Python önbelleği
 __pycache__/
 *.py[cod]
+# Yerel ortam ve test verileri
 .venv/
 .pytest_cache/
