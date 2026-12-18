@@ -1,2 +1,3 @@
+# Araç bağlantısı ve MAVLink iletişimi
 dronekit==2.9.2
 pymavlink==2.4.49
