@@ -1,3 +1,5 @@
+"""Gerçek araca bağlanmadan rota, operatör komutları ve sınır kontrollerini sınar."""
+
 import io
 import sys
 import runpy
